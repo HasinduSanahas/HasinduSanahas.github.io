@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sel Lipi OCR — Reading Sri Lanka's Ancient Stone Inscriptions with ML | Hasindu Sanahas</title>
-<meta name="description" content="Hasindu Sanahas built Sel Lipi OCR, an ML research experiment reading ancient Sri Lankan stone inscriptions (Brahmi and Sinhala) and Sinhala handwriting — honest limits included.">
+<meta name="description" content="Hasindu Sanahas built Sel Lipi OCR, an ML research experiment reading ancient Sri Lankan stone inscriptions (Brahmi and Sinhala) and Sinhala handwriting.">
 <meta name="author" content="Hasindu Sanahas">
 <link rel="canonical" href="https://hasindusanahas.github.io/sel-lipi-ocr.html">
 <meta property="og:type" content="article">
@@ -13,26 +13,34 @@
 <meta property="og:url" content="https://hasindusanahas.github.io/sel-lipi-ocr.html">
 <meta property="og:site_name" content="Hasindu Sanahas">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Sel Lipi OCR — Reading Sri Lanka's Ancient Stone Inscriptions with ML","description":"ML research experiment reading ancient Sri Lankan stone inscriptions (Brahmi and Sinhala) and Sinhala handwriting.","url":"https://hasindusanahas.github.io/sel-lipi-ocr.html","author":{"@type":"Person","name":"Hasindu Sanahas","url":"https://hasindusanahas.github.io/","sameAs":["https://github.com/HasinduSanahas","https://www.linkedin.com/in/hasindu-sanahas-05a3b7308","https://www.instagram.com/hasindu_sanahas","https://www.facebook.com/hasindu.sanahas"]}}
+{"@context":"https://schema.org","@type":"Article","headline":"Sel Lipi OCR — Reading Sri Lanka's Ancient Stone Inscriptions with ML","description":"ML research experiment reading Early Brahmi, later Sinhala inscriptions, and Sinhala handwriting.","author":{"@type":"Person","name":"Hasindu Sanahas","url":"https://hasindusanahas.github.io/"},"mainEntityOfPage":"https://hasindusanahas.github.io/sel-lipi-ocr.html"}
 </script>
-<style>body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#0d1117;color:#e6edf3;line-height:1.7}main{max-width:760px;margin:0 auto;padding:48px 20px 72px}h1{line-height:1.2}a{color:#58a6ff}.muted{color:#9fb3c8}.card{background:#161b22;border:1px solid #30363d;border-radius:14px;padding:20px;margin:24px 0}</style>
+<style>body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#0d1117;color:#e6edf3;line-height:1.7}main{max-width:760px;margin:0 auto;padding:48px 20px 80px}a{color:#58a6ff}h1{line-height:1.25;font-size:2rem}h2{margin-top:2em}.muted{color:#8b949e}.card{border:1px solid #30363d;border-radius:10px;padding:16px 20px;background:#161b22}</style>
 </head>
 <body>
 <main>
 <p><a href="./">← Hasindu Sanahas</a></p>
 <h1>Sel Lipi OCR — Reading Sri Lanka's Ancient Stone Inscriptions with ML</h1>
 <p class="muted">By <a href="./">Hasindu Sanahas</a>, developer from Sri Lanka.</p>
-<p>Sri Lanka's stone inscriptions carry centuries of history in Early Brahmi and later Sinhala scripts — but reading them usually needs specialist knowledge, and clear labelled data is scarce. <strong>Sel Lipi OCR</strong> is my research experiment asking a simple question: how far can a small machine-learning model, built with pure NumPy, get in reading these inscriptions and Sinhala handwriting?</p>
+<div class="card"><p><strong>Open source on GitHub:</strong> <a href="https://github.com/HasinduSanahas/sel-lipi-ocr">github.com/HasinduSanahas/sel-lipi-ocr</a> — explore the code and docs, open an issue, or help improve the project.</p></div>
+<p>Sri Lanka's stone inscriptions carry centuries of history in Early Brahmi and later Sinhala scripts, but reading them usually needs specialist training. Sel Lipi OCR ("sel lipi" = stone script) is my ML research experiment to make that reading more accessible.</p>
 <h2>What it does</h2>
-<p>The project trains and evaluates models for inscription line reading and Sinhala handwriting, with demo examples, result tables, and open code so anyone can test it on a clear estampage or inscription scan and report what happens.</p>
-<div class="card"><h2>Honest limits</h2><p>This is research, not a finished reader. It does not read every inscription correctly yet, especially hard rock photos with glare, damage, or low contrast. Outputs are experiments to check — not guaranteed readings. Labelled inscription data is the biggest bottleneck.</p></div>
+<p>The project trains and evaluates models for inscription line reading and Sinhala handwriting, with documented baselines, error analysis, and clear limits. Work so far includes a CRNN+CTC baseline and a handwriting model, plus research notes on why real rock photos are much harder than clean chart images.</p>
+<div class="card"><h2>Honest limits</h2><p>This is research, not a finished reader. It does not read arbitrary weathered rock photos reliably yet, and published numbers come with caveats in the repository. That honesty is deliberate: the goal is steady, verifiable progress with community help — especially labelled inscription photos.</p></div>
+<h2>Frequently asked questions</h2>
+<h3>Is there an OCR tool for ancient Sri Lankan inscriptions?</h3>
+<p>Yes — Sel Lipi OCR is an open research project working on exactly that. It is still at research stage, though: it is not yet a reliable finished reader for arbitrary weathered rock photos, and its output should be checked by a person who knows the script.</p>
+<h3>What scripts does Sel Lipi OCR read?</h3>
+<p>It works on Early Brahmi and later Sinhala inscription forms, and also on Sinhala handwriting. Coverage is uneven — clean, chart-like images are much easier than real, weathered, or cursive material, which remains difficult.</p>
+<h3>Is it free/open source?</h3>
+<p>Yes. The code is free and open source under the MIT license on <a href="https://github.com/HasinduSanahas/sel-lipi-ocr">GitHub</a>. Note that the training data is not included in the repository; check the repo for the current code, documentation, and known limits before relying on it.</p>
 <h2>Try it and help</h2>
 <ul>
 <li><a href="https://hasindusanahas.github.io/sel-lipi-ocr/">Sel Lipi OCR project page</a></li>
-<li><a href="https://github.com/HasinduSanahas/sel-lipi-ocr">GitHub repository</a> — star it if you find it useful; it helps more people discover Sri Lankan inscription research.</li>
-<li><a href="https://github.com/HasinduSanahas/sel-lipi-ocr/blob/main/CONTRIBUTING.md">Contributing guide</a> — test the demo, contribute labelled line crops, or pick up a good first issue.</li>
+<li><a href="https://github.com/HasinduSanahas/sel-lipi-ocr">GitHub repository</a> — star it if you find it interesting</li>
+<li><a href="https://github.com/HasinduSanahas/sel-lipi-ocr/blob/main/CONTRIBUTING.md">Contributing guide</a> — labelled photos are the biggest help</li>
 </ul>
-<p>More projects by Hasindu Sanahas, including WA Manager for small businesses, are on the <a href="./">homepage</a> and <a href="https://github.com/HasinduSanahas">GitHub</a>.</p>
+<p>More projects by Hasindu Sanahas, including WA Manager for small businesses, are on the <a href="./">home page</a>.</p>
 </main>
 </body>
 </html>
