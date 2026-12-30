@@ -1,0 +1,8 @@
+/* TEAM */
+Developer: Hasindu Sanahas
+Location: Sri Lanka
+GitHub: https://github.com/HasinduSanahas
+
+/* SITE */
+Standards: HTML, CSS, JavaScript
+Software: GitHub Pages
